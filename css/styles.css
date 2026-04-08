@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+a{
+  text-decoration: none;
+}
+.container {
+  width: 1170px;
+  margin: 0 auto;
+}
+/* All Common CSS END */
+
+#header {
+  padding: 50px 0;
+  background: white;
+}
+.logowithmenu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  width: 20%;
+}
+.menu {
+  width: 80%;
+}
+.menu ul {
+  display: flex;
+  justify-content: center;
+}
+.menu ul li a {
+  margin: 0 15px;
+  color: rgb(0, 0, 0);
+  text-transform: uppercase;
+  font-size: 20px;
+  font-weight: 700;
+  transition: .4s;
+}
+.menu ul li a:hover {
+  color: red;
+}
